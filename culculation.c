@@ -13,7 +13,7 @@ double sum(double a,int n){
   int i;
   double result=0;
   for (i=0;i<n;i++){
-    result +=a_n(a,n);
+    result +=a_n(a,i+1);
   }
   return result;
 }
